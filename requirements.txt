@@ -1,3 +1,5 @@
 flask
-yfinance
+yfinance>=0.2.61
 flask-cors
+curl_cffi
+cachetools
